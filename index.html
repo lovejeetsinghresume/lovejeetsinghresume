@@ -1,176 +1,270 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lovejeet Singh - Dishwasher Professional</title>
+    <title>Lovejeet Singh - Food Service Professional</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         body {
             font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* A subtle pattern for the hero background */
+        .hero-pattern {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#dbeafe 1px, transparent 1px);
+            background-size: 16px 16px;
         }
     </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#1e3a8a',
+                        'brand-green': '#059669',
+                        'light-gray': '#f8fafc',
+                    },
+                },
+            },
+        }
+    </script>
 </head>
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-white text-gray-800 antialiased">
 
-    <!-- Hero Section -->
-    <header id="hero" class="bg-gradient-to-r from-emerald-600 to-teal-700 text-white">
-        <div class="max-w-6xl mx-auto px-6 py-24 md:py-32 text-center">
-            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">Lovejeet Singh</h1>
-            <p class="mt-4 text-xl md:text-3xl font-medium text-emerald-100">Dishwasher & Sanitation Professional</p>
-            <div class="mt-8 inline-flex items-center bg-white text-emerald-700 font-bold py-3 px-6 rounded-full shadow-lg">
-                <!-- Shield Icon -->
-                <svg class="w-6 h-6 mr-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.333 9-6.03 9-11.623 0-1.314-.213-2.57-.6-3.751A11.959 11.959 0 0115.25 2.714" />
-                </svg>
-                <span>Valid Food Handler Certificate</span>
+    <!-- Header / Nav -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-200">
+        <div class="container mx-auto max-w-6xl px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-xl font-bold text-brand-blue tracking-tight">LOVEJEET SINGH</div>
+                <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#summary" class="text-gray-600 hover:text-brand-blue transition-colors">Summary</a>
+                    <a href="#skills" class="text-gray-600 hover:text-brand-blue transition-colors">Skills</a>
+                    <a href="#experience" class="text-gray-600 hover:text-brand-blue transition-colors">Experience</a>
+                    <a href="#education" class="text-gray-600 hover:text-brand-blue transition-colors">Education</a>
+                </nav>
             </div>
         </div>
     </header>
 
-    <!-- About Me Section -->
-    <section id="about" class="py-20 px-6">
-        <div class="max-w-4xl mx-auto text-center">
-            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Reliable, Diligent, and Ready to Work</h2>
-            <p class="text-lg md:text-xl text-gray-700 leading-relaxed">
-                I'm a punctual and dependable team player with over 2 years of experience in sanitation and cleaning. I thrive in fast-paced, event-based environments and am committed to maintaining the highest standards of kitchen hygiene and safety. I am fully available for evening and weekend schedules.
-            </p>
-        </div>
-    </section>
+    <!-- Main Content -->
+    <main>
 
-    <!-- Certifications & Skills -->
-    <section id="skills" class="bg-white py-20 px-6">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Key Qualifications</h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                
-                <!-- Certifications -->
-                <div>
-                    <h3 class="text-2xl font-bold text-emerald-700 mb-6">My Certifications</h3>
-                    <div class="space-y-6">
-                        <!-- Food Safety Card -->
-                        <div class="flex items-start p-6 bg-gray-50 rounded-lg shadow-sm">
-                            <svg class="w-8 h-8 text-emerald-600 shrink-0 mr-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.333 9-6.03 9-11.623 0-1.314-.213-2.57-.6-3.751A11.959 11.959 0 0115.25 2.714" />
-                            </svg>
-                            <div>
-                                <h4 class="text-xl font-bold text-gray-900">Food Safety Certification</h4>
-                                <p class="text-gray-600 mt-1">Valid: 2025 – 2030</p>
+        <!-- Hero Section -->
+        <section class="hero-pattern">
+            <div class="container mx-auto max-w-6xl px-4 py-20 md:py-32 text-center">
+                <div class="bg-green-100 text-brand-green text-sm font-semibold inline-flex items-center px-4 py-1 rounded-full mb-6 shadow-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                    </svg>
+                    FoodSafe Level 1 Certified & Ready to Work
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-brand-blue leading-tight mb-6">
+                    Reliable & Diligent<br>Food Service Professional
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    Committed to maintaining the highest standards of kitchen hygiene, safety, and customer service for the Chartwells team.
+                </p>
+                <div class="flex justify-center items-center space-x-4 text-sm text-gray-600">
+                    <span class="flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-1.54 1.06l-1.353-1.353a1 1 0 00-1.414 0 1 1 0 000 1.414l1.353 1.353a1 1 0 01-1.06 1.54l-4.435-.74A1 1 0 012 11.846V3zM11.707 6.293a1 1 0 01.082 1.403l-1.354 1.354a1 1 0 000 1.414 1 1 0 001.414 0l1.354-1.354a1 1 0 011.403.082l4.435.74A1 1 0 0119 11.846V3a1 1 0 00-1-1h-2.153a1 1 0 00-.986.836l-.74 4.435z" />
+                        </svg>
+                        +1 (742) 247-0123
+                    </span>
+                    <span class="text-gray-300">|</span>
+                    <span class="flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                        </svg>
+                        lovejeetwraichh@gmail.com
+                    </span>
+                    <span class="text-gray-300">|</span>
+                    <span class="flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                        </svg>
+                        Peterborough, ON
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Summary -->
+        <section id="summary" class="py-20 md:py-24 bg-white">
+            <div class="container mx-auto max-w-6xl px-4">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h2 class="text-3xl font-bold text-brand-blue mb-6">Professional Summary</h2>
+                    <p class="text-lg text-gray-700">
+                        Reliable and diligent worker with a valid Food Safety Certificate and over 2 years of experience in sanitation and cleaning roles. Eager to support the Chartwells team in a fast-paced, food service environment. A punctual and dependable team player committed to maintaining the highest standards of kitchen hygiene, safety, and customer service.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="py-20 md:py-24 bg-light-gray">
+            <div class="container mx-auto max-w-6xl px-4">
+                <h2 class="text-3xl font-bold text-brand-blue text-center mb-16">Certifications</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+                    <!-- Food Safety Cert -->
+                    <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-green-100 text-brand-green rounded-full p-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-semibold text-gray-900">Food Safety Certification Program</h3>
+                                <p class="text-sm text-gray-600">(Equivalent to FoodSafe Level 1)</p>
+                                <p class="text-sm font-medium text-gray-700 mt-1">Valid: 2025 – 2030</p>
                             </div>
                         </div>
-                        <!-- Smart Serve Card -->
-                        <div class="flex items-start p-6 bg-gray-50 rounded-lg shadow-sm">
-                            <svg class="w-8 h-8 text-emerald-600 shrink-0 mr-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 6v.75m0 3v.75m0 3v.75m0 3v.75M4.5 6v.75m0 3v.75m0 3v.75m0 3v.75m6-15v.75m0 3v.75m0 3v.75m0 3v.75M10.5 6a2.25 2.25 0 100 4.5 2.25 2.25 0 000-4.5z" />
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5A7.5 7.5 0 0112 3c1.99 0 3.823.768 5.18 2.02S19.5 7.99 19.5 10.5z" />
-                            </svg>
-                            <div>
-                                <h4 class="text-xl font-bold text-gray-900">Smart Serve Certificate</h4>
-                                <p class="text-gray-600 mt-1">Valid: 2025 – 2030</p>
+                    </div>
+                    <!-- Smart Serve -->
+                    <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-blue-100 text-brand-blue rounded-full p-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                                </svg>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-semibold text-gray-900">Smart Serve Certificate</h3>
+                                <p class="text-sm text-gray-600">Responsible Alcohol Service</p>
+                                <p class="text-sm font-medium text-gray-700 mt-1">Valid: 2025 – 2030</p>
                             </div>
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <!-- Key Skills -->
-                <div>
-                    <h3 class="text-2xl font-bold text-emerald-700 mb-6">My Skills</h3>
-                    <div class="flex flex-wrap gap-3">
-                        <span class="bg-emerald-100 text-emerald-800 text-md font-medium px-4 py-2 rounded-full">Food Safety & Handling</span>
-                        <span class="bg-emerald-100 text-emerald-800 text-md font-medium px-4 py-2 rounded-full">Sanitization Procedures</span>
-                        <span class="bg-emerald-100 text-emerald-800 text-md font-medium px-4 py-2 rounded-full">Works Well Under Pressure</span>
-                        <span class="bg-emerald-100 text-emerald-800 text-md font-medium px-4 py-2 rounded-full">Fast-Paced Environment</span>
-                        <span class="bg-emerald-100 text-emerald-800 text-md font-medium px-4 py-2 rounded-full">Dependable & Flexible</span>
-                        <span class="bg-emerald-100 text-emerald-800 text-md font-medium px-4 py-2 rounded-full">Punctual & Organized</span>
-                        <span class="bg-emerald-100 text-emerald-800 text-md font-medium px-4 py-2 rounded-full">Team Player</span>
-                        <span class="bg-emerald-100 text-emerald-800 text-md font-medium px-4 py-2 rounded-full">Evenings & Weekends</span>
+
+        <!-- Key Skills -->
+        <section id="skills" class="py-20 md:py-24 bg-white">
+            <div class="container mx-auto max-w-6xl px-4">
+                <h2 class="text-3xl font-bold text-brand-blue text-center mb-16">Key Skills</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Food Service & Sanitation -->
+                    <div class="bg-light-gray p-6 rounded-lg border border-gray-200">
+                        <h3 class="text-xl font-semibold text-brand-blue mb-4">Food Service & Sanitation</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-brand-green" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>Food Safety & Handling</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-brand-green" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>Sanitization Procedures</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-brand-green" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>Kitchen Equipment Cleaning</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-brand-green" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>Food Preparation (Washing, Peeling)</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-brand-green" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>General Cleaning Duties</li>
+                        </ul>
+                    </div>
+                    <!-- Personal Suitability -->
+                    <div class="bg-light-gray p-6 rounded-lg border border-gray-200">
+                        <h3 class="text-xl font-semibold text-brand-blue mb-4">Personal Suitability</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-brand-green" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>Dependable & Flexible</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-brand-green" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>Punctual & Organized</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-brand-green" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>Team Player</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-brand-green" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>Strong Time Management</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-brand-green" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>Works Independently & In a Team</li>
+                        </ul>
+                    </div>
+                    <!-- Availability -->
+                    <div class="bg-light-gray p-6 rounded-lg border border-gray-200">
+                        <h3 class="text-xl font-semibold text-brand-blue mb-4">Availability</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-brand-green" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd" />
+                                </svg> 
+                                Available from Saturday to Tuesday (anytime).
+                            </li>
+                        </ul>
                     </div>
                 </div>
-
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="py-20 px-6 bg-gray-50">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">My Experience</h2>
-            
-            <!-- Job 1 -->
-            <div class="bg-white p-8 rounded-lg shadow-lg mb-8">
-                <div class="flex flex-col sm:flex-row justify-between sm:items-center mb-2">
-                    <h3 class="text-2xl font-bold text-emerald-700">Janitor</h3>
-                    <span class="text-gray-600 font-medium mt-1 sm:mt-0">2022 – 2023</span>
-                </div>
-                <p class="text-lg italic text-gray-700 mb-4">LIC Agent Office, Nabha, Punjab</p>
-                <ul class="list-disc list-inside space-y-2 text-gray-700 text-lg">
-                    <li>Maintained sanitation for a professional office, including kitchen and breakroom areas.</li>
-                    <li>Ensured all restrooms were thoroughly cleaned, sanitized, and restocked.</li>
-                    <li>Responsible for washing food prep surfaces, worktables, and appliances.</li>
-                    <li>Managed all trash and recycling removal and sanitation of receptacles.</li>
-                </ul>
-            </div>
+        <!-- Professional Experience -->
+        <section id="experience" class="py-20 md:py-24 bg-light-gray">
+            <div class="container mx-auto max-w-6xl px-4">
+                <h2 class="text-3xl font-bold text-brand-blue text-center mb-16">Professional Experience</h2>
+                <div class="max-w-3xl mx-auto space-y-12">
+                    
+                    <!-- Job 1: Janitor -->
+                    <div class="relative pl-8 sm:pl-12 py-4">
+                        <!-- Vertical Line -->
+                        <div class="absolute left-0 top-0 bottom-0 w-0.5 bg-gray-200"></div>
+                        <!-- Circle -->
+                        <div class="absolute left-[-9px] top-6 w-5 h-5 bg-white border-4 border-brand-blue rounded-full"></div>
+                        
+                        <h3 class="text-2xl font-semibold text-gray-900">Janitor</h3>
+                        <p class="text-md font-medium text-brand-blue mb-2">LIC Agent Office, Nabha, Punjab</p>
+                        <p class="text-sm text-gray-500 font-medium mb-4">2022 – 2023</p>
+                        <ul class="list-disc list-outside pl-5 space-y-2 text-gray-700">
+                            <li>Maintained a high standard of cleanliness and sanitation for a professional office.</li>
+                            <li>Ensured kitchen/breakroom areas were thoroughly cleaned, sanitized, and restocked.</li>
+                            <li>Responsible for washing food prep surfaces, worktables, and appliances.</li>
+                            <li>Managed all trash and recycling removal and sanitation of receptacles.</li>
+                            <li>Worked independently after hours, demonstrating reliability and dependability.</li>
+                        </ul>
+                    </div>
 
-            <!-- Job 2 -->
-            <div class="bg-white p-8 rounded-lg shadow-lg">
-                <div class="flex flex-col sm:flex-row justify-between sm:items-center mb-2">
-                    <h3 class="text-2xl font-bold text-emerald-700">House Cleaner</h3>
-                    <span class="text-gray-600 font-medium mt-1 sm:mt-0">2023 – 2024</span>
-                </div>
-                <p class="text-lg italic text-gray-700 mb-4">Self-Employed, Nabha, Punjab</p>
-                <ul class="list-disc list-inside space-y-2 text-gray-700 text-lg">
-                    <li>Performed detailed cleaning and sanitization of kitchen and bathroom fixtures.</li>
-                    <li>Managed time efficiently to service multiple locations per day in a fast-paced environment.</li>
-                    <li>Maintained a high standard of cleanliness and sanitation.</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Education Section -->
-    <section id="education" class="bg-white py-20 px-6">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Education</h2>
-            <div class="flex flex-col md:flex-row justify-center gap-8">
-                <div class="bg-gray-50 p-8 rounded-lg shadow-sm text-center md:text-left">
-                    <h3 class="text-xl font-bold text-emerald-700">Bachelor of Business Administration</h3>
-                    <p class="text-lg text-gray-700 italic mt-1">Trent University, Peterborough, ON</p>
-                    <p class="text-gray-600 font-medium">2025 – Present</p>
-                </div>
-                <div class="bg-gray-50 p-8 rounded-lg shadow-sm text-center md:text-left">
-                    <h3 class="text-xl font-bold text-emerald-700">Secondary School Graduation</h3>
-                    <p class="text-lg text-gray-700 italic mt-1">Dayanand Public School, Nabha, Punjab</p>
-                    <p class="text-gray-600 font-medium">Graduated March 2023</p>
+                    <!-- Job 2: House Cleaner -->
+                    <div class="relative pl-8 sm:pl-12 py-4">
+                        <!-- Vertical Line -->
+                        <div class="absolute left-0 h-full w-0.5 bg-gray-200"></div>
+                        <!-- Circle -->
+                        <div class="absolute left-[-9px] top-6 w-5 h-5 bg-white border-4 border-brand-blue rounded-full"></div>
+
+                        <h3 class="text-2xl font-semibold text-gray-900">House Cleaner</h3>
+                        <p class="text-md font-medium text-brand-blue mb-2">Self-Employed, Nabha, Punjab</p>
+                        <p class="text-sm text-gray-500 font-medium mb-4">2023 – 2024</p>
+                        <ul class="list-disc list-outside pl-5 space-y-2 text-gray-700">
+                            <li>Performed detailed cleaning and sanitization of kitchen fixtures and appliances.</li>
+                            <li>Managed time efficiently to service multiple locations, demonstrating ability to work in a fast-paced, schedule-driven environment.</li>
+                            <li>Maintained a high standard of cleanliness and sanitation.</li>
+                        </ul>
+                    </div>
+
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Footer -->
-    <footer class="bg-gray-900 text-white py-16 px-6 text-center">
-        <h2 class="text-4xl font-bold mb-6">Contact Me</h2>
-        <p class="text-xl text-gray-300 mb-8">I'm ready to start and available for an interview at your convenience.</p>
-        <div class="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-10 text-lg">
-            <!-- Email -->
-            <a href="mailto:lovejeetwraichh@gmail.com" class="flex items-center text-emerald-300 hover:text-emerald-200 transition duration-300">
-                <svg class="w-6 h-6 mr-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
-                </svg>
-                lovejeetwraichh@gmail.com
-            </a>
-            <!-- Phone -->
-            <span class="flex items-center text-emerald-300">
-                <svg class="w-6 h-6 mr-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.211-.998-.552-1.348l-2.46-2.46a2.25 2.25 0 00-3.182 0l-1.096 1.096c-1.026-.45-1.954-.99-2.83-1.614C9.53 13.91 8.95 13.083 8.49 12.057l1.096-1.096a2.25 2.25 0 000-3.182L7.38 5.602a2.25 2.25 0 00-1.348-.552H4.75A2.25 2.25 0 002.25 6.75z" />
-                </svg>
-                +1 (742) 247-0123
-            </span>
+        <!-- Education -->
+        <section id="education" class="py-20 md:py-24 bg-white">
+            <div class="container mx-auto max-w-6xl px-4">
+                <h2 class="text-3xl font-bold text-brand-blue text-center mb-16">Education</h2>
+                <div class="max-w-3xl mx-auto space-y-8">
+                    <!-- University -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900">Bachelor of Business Administration (In Progress)</h3>
+                        <p class="text-md text-gray-700 mb-1">Trent University, Peterborough, ON</p>
+                        <p class="text-sm text-gray-500 font-medium">2025 – Present</p>
+                    </div>
+                    <!-- High School -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900">Secondary (High) School Graduation Certificate</h3>
+                        <p class="text-md text-gray-700 mb-1">Dayanand Public School, Nabha, Punjab</p>
+                        <p class="text-sm text-gray-500 font-medium">Graduated March 2023</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-blue text-blue-100 mt-20">
+        <div class="container mx-auto max-w-6xl px-4 py-12 text-center">
+            <p class="text-lg font-semibold mb-2">Ready to contribute to the Chartwells team.</p>
+            <p class="text-sm text-blue-200">Made with ❤️ for Chartwells by Lovejeet Singh</p>
         </div>
     </footer>
 
 </body>
 </html>
+
